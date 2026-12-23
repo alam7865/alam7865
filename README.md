@@ -17,7 +17,7 @@ html
 - 🎓 B.Tech in Electronics and Communication Engineering from **NIT Silchar**
 - 🏆 Solved **1,000+ DSA problems** across coding platforms
 - 👨‍💻 All my projects: [Portfolio](https://sabazalam.netlify.app/) | [GitHub](https://github.com/alam7865)
-- 📫 Reach me at **sabbajalam5@gmail.com**
+- 📫 Reach me at **sabaz.nitsilchar5@gmail.com**
 - 💼 Open to **Software Engineer, Python Backend Developer, and AI Engineer** opportunities
 
 <h3 align="left">Connect with me:</h3>
